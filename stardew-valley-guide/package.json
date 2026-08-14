@@ -1,0 +1,11 @@
+{
+  "name": "stardew-valley-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node scripts/check.mjs",
+    "lint": "node scripts/check.mjs"
+  }
+}
